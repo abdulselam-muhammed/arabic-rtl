@@ -1,0 +1,11 @@
+{
+  "name": "arabic-rtl",
+  "owner": { "name": "Abdulselam Muhammed", "url": "https://github.com/abdulselam-muhammed" },
+  "plugins": [
+    {
+      "name": "arabic-rtl",
+      "source": "./plugins/arabic-rtl",
+      "description": "Shows Claude's Arabic replies right-to-left, with English words kept in place. Paragraphs, lists and tables; code stays left-to-right."
+    }
+  ]
+}

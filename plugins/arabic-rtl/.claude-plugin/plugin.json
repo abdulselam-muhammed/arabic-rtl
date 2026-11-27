@@ -1,0 +1,10 @@
+{
+  "name": "arabic-rtl",
+  "version": "0.1.1",
+  "description": "Shows Claude's Arabic replies right-to-left, with English words kept in place. Paragraphs, lists and tables; code stays left-to-right.",
+  "author": { "name": "Abdulselam Muhammed", "url": "https://github.com/abdulselam-muhammed" },
+  "homepage": "https://github.com/abdulselam-muhammed/arabic-rtl",
+  "repository": "https://github.com/abdulselam-muhammed/arabic-rtl",
+  "license": "MIT",
+  "keywords": ["arabic", "rtl", "right-to-left", "bidi", "mod"]
+}
